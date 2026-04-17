@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NBA Player Stats Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="title-block">
+        <h1>NBA Player Stats Dashboard</h1>
+      </div>
+      <button id="darkToggle">Toggle Dark Mode</button>
+    </header>
+    <div class="controls">
+      <input type="text" id="searchInput" placeholder="Search players..." />
+      <select id="teamFilter">
+        <option value="ALL">All</option>
+      </select>
+    </div>
+    <table id="statsTable">
+      <thead>
+        <tr>
+          <th data-col="name">Name</th>
+          <th data-col="team">Team</th>
+          <th data-col="points">Points</th>
+          <th data-col="rebounds">Rebounds</th>
+          <th data-col="assists">Assists</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody"></tbody>
+    </table>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
